@@ -13,7 +13,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^16.3.0",
-    "lerna": "^10.1.1",
+    "lerna": "^10.1.3",
     "prettier": "^3.6.2",
     "typescript": "^5.9.2",
     "typescript-eslint": "^8.42.0"
@@ -38,6 +38,27 @@
   "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26"
+  },
+  "resolutions": {
+    "handlebars": "^4.7.10",
+    "**/css-what": "^8.1.0",
+    "**/glob": "^14.0.6",
+    "**/websocket-driver": "^0.8.3",
+    "**/nth-check": "^2.0.1",
+    "**/postcss": "^8.5.23",
+    "**/semver": "^7.8.6",
+    "**/underscore": "^1.13.8",
+    "**/@tootallnate/once": "^2.0.1",
+    "**/serialize-javascript": "^7.1.3",
+    "**/svgo": "^2.8.4",
+    "**/uuid": "^11.1.1",
+    "**/webpack-dev-middleware": "^7.4.6",
+    "**/webpack-dev-server": "^5.2.6",
+    "lerna/**/tar": "^8.0.2",
+    "lerna/**/minimatch": "^11.0.10",
+    "lerna/npm-packlist/glob": "^14.0.6",
+    "lerna/semver": "^7.8.6",
+    "@ducanh2912/next-pwa/semver": "^7.8.6"
   },
   "dependencies": {
     "@typescript-eslint/eslint-plugin": "^8.44.0",
