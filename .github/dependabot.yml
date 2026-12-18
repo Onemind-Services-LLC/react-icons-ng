@@ -2,6 +2,7 @@ version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
+    target-branch: "dev"
     labels:
       - "type: dependencies"
     schedule:
@@ -10,24 +11,25 @@ updates:
 
   - package-ecosystem: "npm"
     directory: "/"
+    target-branch: "dev"
     labels:
       - "type: dependencies"
     schedule:
       interval: "daily"
     open-pull-requests-limit: 10
     registries: "*"
-
   - package-ecosystem: "npm"
     directory: "packages/demo/"
+    target-branch: "dev"
     labels:
       - "type: dependencies"
     schedule:
       interval: "daily"
     open-pull-requests-limit: 10
     registries: "*"
-
   - package-ecosystem: "npm"
     directory: "packages/demo-pack/"
+    target-branch: "dev"
     labels:
       - "type: dependencies"
     schedule:
@@ -37,6 +39,7 @@ updates:
 
   - package-ecosystem: "npm"
     directory: "packages/preview/"
+    target-branch: "dev"
     labels:
       - "type: dependencies"
     schedule:
@@ -46,6 +49,7 @@ updates:
 
   - package-ecosystem: "npm"
     directory: "packages/react-icons-ng/"
+    target-branch: "dev"
     labels:
       - "type: dependencies"
     schedule:
@@ -55,6 +59,7 @@ updates:
 
   - package-ecosystem: "npm"
     directory: "packages/ts-test/"
+    target-branch: "dev"
     labels:
       - "type: dependencies"
     schedule:
@@ -64,6 +69,7 @@ updates:
 
   - package-ecosystem: "npm"
     directory: "packages/webpack5-test/"
+    target-branch: "dev"
     labels:
       - "type: dependencies"
     schedule:
